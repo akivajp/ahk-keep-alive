@@ -4,23 +4,27 @@
 
 ## ファイル
 
-- `keep_awake.ahk` - 1分ごとにマウスを1ピクセル移動させる常駐スクリプト（AutoHotkey v2 対応）。
+- `keep_awake.ahk` - 1分ごとにマウスを1ピクセル動かして戻す常駐スクリプト（AutoHotkey v2 対応）。
+- `release/keep_awake.exe` - 上のスクリプトを Ahk2Exe でコンパイルしたもの。AutoHotkey のインストールは不要です。
+- `icons/` - アイコン（SVG と ICO）。
 
 ## 要件
 
 - Windows
-- AutoHotkey v2.x（https://www.autohotkey.com/）
+- AutoHotkey v2.x（https://www.autohotkey.com/）。`release/keep_awake.exe` を使う場合は不要です。
 
 ## 使い方
 
 1. AutoHotkey v2 をインストールします。
 2. `keep_awake.ahk` をダブルクリックして実行します。
 
-ホットキー:
+起動直後から有効です。操作は、タスクトレイのアイコンを右クリックして出るメニューで行います。
 
-- F8: スクリプトの有効/無効をトグルします。
-- F9: デバッグ用に1回だけマウスを移動します（動作確認用）。
-- Ctrl+Alt+Q: スクリプトを終了します。
+- 無効化 / 有効化: マウスの移動を止める、または再開します。
+- デバッグで1回移動: 1回だけマウスを動かします（動作確認用）。
+- 終了: スクリプトを終了します。
+
+ホットキー（F8・F9・Ctrl+Alt+Q）は、既定では `keep_awake.ahk` の中でコメントアウトしてあります。使う場合はコメントを外してください。
 
 ## スタートアップ登録（オプション）
 
